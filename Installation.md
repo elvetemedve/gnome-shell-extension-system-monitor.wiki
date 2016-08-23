@@ -4,10 +4,13 @@
 
 Instructions for installing dependencies:
 * Ubuntu Linux and derivatives:
+
   sudo apt install gir1.2-gtop-2.0
 * Fedora Linux and derivatives:
+
   sudo yum install libgtop2
 * Arch Linux and derivatives:
+
   sudo pacman -S libgtop
 
 # Installation
