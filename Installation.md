@@ -16,5 +16,7 @@ Instructions for installing dependencies:
 # Installation
 
 This extension can be installed in th following ways:
+
 1. For automatic installation go to https://extensions.gnome.org/extension/1064/system-monitor/ and turn the switch to On state.
+
 2. For manual installation follow the steps in the [README](https://github.com/elvetemedve/gnome-shell-extension-system-monitor#build) file.
