@@ -6,7 +6,7 @@
 To install dependencies:
 * Debian GNU/Linux, Ubuntu GNU/Linux and derivatives:
 
-    `sudo apt install gir1.2-gtop-2.0`
+    `sudo apt install gir1.2-gtop-2.0 libgtop2-dev`
 * Fedora GNU/Linux and derivatives:
 
     `sudo yum install libgtop2`
