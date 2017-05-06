@@ -18,7 +18,7 @@ You will have to **restart the shell** (`ALT+F2` &rarr; `r`) **after installing*
 
 # Installation
 
-This extension can be installed in th following ways:
+This extension can be installed in the following ways:
 
 1. For automatic installation go to [System Monitor's Gnome Extensions Page](https://extensions.gnome.org/extension/1064/system-monitor/) and turn the switch to **On** state.
 
